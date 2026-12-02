@@ -28,11 +28,26 @@ Python 3.8+，无第三方库。
 
 ## 安装
 
+一个目录三种装法，`SKILL.md` 与 `agents/openai.yaml` 都是通用格式。
+
+| Agent | 装到哪 |
+| --- | --- |
+| Codex（用户级） | `~/.agents/skills/ai-workfile-hygiene` |
+| Codex（仓库级） | `<repo>/.agents/skills/ai-workfile-hygiene` |
+| Claude Code | `~/.claude/skills/ai-workfile-hygiene` |
+| DSH | `~/.dsh/skills/ai-workfile-hygiene` |
+
 ```powershell
+# Codex 用户级
+git clone https://github.com/LawrenZzz/ai-workfile-hygiene.git "$env:USERPROFILE\.agents\skills\ai-workfile-hygiene"
+
+# DSH
 git clone https://github.com/LawrenZzz/ai-workfile-hygiene.git "$env:USERPROFILE\.dsh\skills\ai-workfile-hygiene"
 ```
 
-Claude Code / Codex / 其它 agent：克隆到各自的 skills 目录，或把 `SKILL.md` 挂进 `AGENTS.md`。
+也可以让 Codex 自己装：`$skill-installer`，然后说「从 https://github.com/LawrenZzz/ai-workfile-hygiene 装这个技能」。装完自动识别，没出现就重启。
+
+更新：`git -C <安装目录> pull`。其它 agent：把 `SKILL.md` 挂进 `AGENTS.md` / 系统提示。
 
 ## 怎么用
 

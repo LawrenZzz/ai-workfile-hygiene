@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 过程文件规范"
+  short_description: "把 AI 干活产生的脚本、dump、临时稿统一收进工作区根目录的 _AI过程文件，交付物回源文件旁边"
+  default_prompt: "开工前先把这些临时文件放哪定下来：过程文件进工作区根 _AI过程文件，改好的交付物放回源文件旁边。"
+
+policy:
+  allow_implicit_invocation: true
